@@ -1,3 +1,6 @@
+/*Tentativa de explicar o código */
+
+
 use std::net::{TcpStream, SocketAddr};
 use std::time::Duration;
 use std::env;
@@ -39,6 +42,6 @@ fn main() {
         tentativas += 1;
         println!("Conectou com sucesso Porta: {}", porta_aberta);
     }
-    
+
     println!("Suas tentativas bem sucedidas {}",tentativas);
 }
